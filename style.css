@@ -1,0 +1,26 @@
+[data-aos]{min-width:0}
+:root{--bg:#f3f6fb;--panel:#fff;--ink:#101a2e;--soft:#4c5a75;--accent:#9a5700;--line:#d5ddeb;--on:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1426;--panel:#14203a;--ink:#eef2fa;--soft:#a9b6d0;--accent:#f0b347;--line:#263558;--on:#101a2e}}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Chakra Petch',system-ui,sans-serif;line-height:1.15}
+a{color:var(--accent)}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.w{max-width:1080px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-block:14px}nav a{text-decoration:none;color:var(--ink);margin-right:18px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-block:70px}
+h1{font-size:clamp(3rem,9vw,6rem)}h2{font-size:2rem;margin-bottom:24px}
+.role{font-size:1.35rem;color:var(--accent);min-height:2.3em;margin:14px 0}
+.lead{color:var(--soft);max-width:52ch}
+.btn{display:inline-block;margin:26px 12px 0 0;padding:11px 22px;border:2px solid var(--accent);border-radius:6px;text-decoration:none;font-weight:600}
+.fill{background:var(--accent);color:var(--on)}
+img{width:100%;display:block;border-radius:6px}
+.hero img{border-radius:50% 50% 8px 8px/38% 38% 8px 8px;aspect-ratio:4/5;object-fit:cover;object-position:65% top}
+section{padding-block:64px;border-top:1px solid var(--line)}
+.about{display:grid;grid-template-columns:.6fr 1.4fr;gap:40px;align-items:center}
+dl div{display:grid;grid-template-columns:220px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}dt{font-weight:600}dd{color:var(--soft)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:8px;padding:24px}
+.card p{color:var(--soft);margin:12px 0}.card ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none}.card li{font-size:.85rem;border:1px solid var(--line);border-radius:4px;padding:2px 9px}
+.tl{border-left:2px solid var(--accent);padding-left:22px}.tl p{margin-bottom:20px}
+@media(max-width:760px){.hero,.about,.grid,dl div{grid-template-columns:1fr}dl div{gap:2px}}
